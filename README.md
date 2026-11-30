@@ -1,2 +1,0 @@
-# examen-kafka
-# examen-kafka
